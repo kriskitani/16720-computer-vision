@@ -1,8 +1,106 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>16-720 Computer Vision | Spring 2027</title><link rel="stylesheet" href="../styles.css"></head>
-<body><main class="page">
-<header class="top-header"><div><h1>16-720 Computer Vision</h1><p class="term">Carnegie Mellon University · Spring 2027</p></div></header>
-<section><h2>Course information</h2><p><strong>Section A</strong> · Tuesdays and Thursdays, 12:30–1:50 p.m. ET · Porter Hall 100</p><p><strong>Instructor</strong> Kris Kitani<br><strong>Teaching assistants</strong> TBD</p><p>Classes meet January 19 through April 29. No class March 9 or 11 (Spring Break) or April 15 (Spring Carnival).</p></section>
-<section><h2>Materials</h2><p><a href="syllabus.pdf?v=3">Spring 2027 syllabus (PDF)</a>. Assessment dates are tentative.</p><p>Assessment details and student platform links will be posted here as they are finalized.</p><p><a href="../">Fall 2026 course archive</a></p></section>
-</main></body></html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="16-720 Computer Vision, Carnegie Mellon University, Spring 2027" />
+  <title>16-720 Computer Vision | Spring 2027</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="top-header">
+      <a class="syllabus-card" href="syllabus.pdf?v=3" aria-label="Open syllabus PDF">
+        <span class="syllabus-label">Syllabus</span>
+        <img class="syllabus-thumb" src="syllabus-thumb.jpg" alt="Thumbnail of the 16-720 syllabus" />
+      </a>
+      <div>
+        <h1>16-720 Computer Vision</h1>
+        <p class="term">Carnegie Mellon University · Spring 2027</p>
+      </div>
+    </header>
+
+    <section class="overview">
+      <p><strong>Time / Location:</strong> Tue / Thu, 12:30–1:50 PM ET · Porter Hall 100</p>
+    </section>
+
+    <section class="people" aria-label="Course staff">
+      <div class="person"><img class="staff-photo" src="../assets/staff/2026-fall/kris-kitani.jpg" alt="Kris Kitani" /><div><strong>Kris Kitani</strong><span>Instructor</span><span>OH by appt.</span></div></div>
+      <div class="person"><div class="photo-placeholder" aria-hidden="true"></div><div><strong>TA TBD</strong></div></div>
+      <div class="person"><div class="photo-placeholder" aria-hidden="true"></div><div><strong>TA TBD</strong></div></div>
+      <div class="person"><div class="photo-placeholder" aria-hidden="true"></div><div><strong>TA TBD</strong></div></div>
+      <div class="person"><div class="photo-placeholder" aria-hidden="true"></div><div><strong>TA TBD</strong></div></div>
+      <div class="person"><div class="photo-placeholder" aria-hidden="true"></div><div><strong>TA TBD</strong></div></div>
+    </section>
+
+    <p class="description">
+      This course covers core ideas in computer vision, including image formation, filtering,
+      recognition, geometry, 3D vision, and modern vision and generative models, with an emphasis
+      on fundamental principles and influential recent work.
+    </p>
+
+    <p class="student-note">
+      Assessment dates are tentative.
+      Enrolled students should use <a href="https://canvas.cmu.edu/courses/57522">Canvas</a> for announcements, due dates, and class resources.
+    </p>
+
+    <section class="schedule">
+      <h2>Schedule</h2>
+      <table>
+        <thead><tr><th>Date</th><th>No.</th><th>Topic</th><th>Assignments / Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Jan 19</td><td>L1</td><td>Intro to Computer Vision</td><td></td></tr>
+          <tr><td>Jan 21</td><td>L2</td><td>Image Filtering and Pyramids</td><td></td></tr>
+          <tr><td>Jan 26</td><td>L3</td><td>Fourier Domain</td><td></td></tr>
+          <tr><td>Jan 28</td><td>L4</td><td>Image Boundaries</td><td></td></tr>
+          <tr><td>Feb 2</td><td>L5</td><td>Feature Detection</td><td>HW1 Released</td></tr>
+          <tr><td>Feb 4</td><td>L6</td><td>Feature Descriptors</td><td></td></tr>
+          <tr><td>Feb 9</td><td>L7</td><td>Image Representations</td><td></td></tr>
+          <tr><td>Feb 11</td><td>–</td><td>Checkpoint 1</td><td></td></tr>
+          <tr><td>Feb 16</td><td>L8</td><td>Classification</td><td></td></tr>
+          <tr><td>Feb 18</td><td>L9</td><td>Neural Networks and Gradient Descent</td><td></td></tr>
+          <tr><td>Feb 23</td><td>L10</td><td>CNN</td><td>HW1 Due<br />HW2 Released</td></tr>
+          <tr><td>Feb 25</td><td>L11</td><td>CNN Detection</td><td></td></tr>
+          <tr><td>Mar 2</td><td>L12</td><td>Attention</td><td></td></tr>
+          <tr><td>Mar 4</td><td>L13</td><td>Vision Transformer</td><td></td></tr>
+          <tr><td>Mar 9, 11</td><td>–</td><td>Spring Break (no class)</td><td></td></tr>
+          <tr><td>Mar 16</td><td>L14</td><td>2D Transformations: Euclidean, Similarity, Affine, Projective</td><td></td></tr>
+          <tr><td>Mar 18</td><td>–</td><td>Checkpoint 2</td><td></td></tr>
+          <tr><td>Mar 23</td><td>L15</td><td>Robust Homography Estimation</td><td>HW2 Due<br />HW3 Released</td></tr>
+          <tr><td>Mar 25</td><td>L16</td><td>Single-View Geometry</td><td></td></tr>
+          <tr><td>Mar 30</td><td>L17</td><td>Camera Models, Pose Estimation, and Triangulation</td><td></td></tr>
+          <tr><td>Apr 1</td><td>L18</td><td>Epipolar Geometry, Essential and Fundamental Matrix</td><td></td></tr>
+          <tr><td>Apr 6</td><td>L19</td><td>Structure from Motion</td><td></td></tr>
+          <tr><td>Apr 8</td><td>L20</td><td>BA &amp; Rectification</td><td></td></tr>
+          <tr><td>Apr 13</td><td>–</td><td>Checkpoint 3</td><td></td></tr>
+          <tr><td>Apr 15</td><td>–</td><td>Spring Carnival (no class)</td><td></td></tr>
+          <tr><td>Apr 20</td><td>L21</td><td>Stereo Block Matching &amp; Optical Flow</td><td>HW3 Due</td></tr>
+          <tr><td>Apr 22</td><td>L22</td><td>Optical Flow</td><td></td></tr>
+          <tr><td>Apr 27</td><td>L23</td><td>Special Topic</td><td></td></tr>
+          <tr><td>Apr 29</td><td>L24</td><td>Conclusion</td><td></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      <span>16-720 Computer Vision · Carnegie Mellon University · Spring 2027</span><br />
+      <span id="last-updated"></span><br />
+      <a href="../">Fall 2026 course archive</a>
+    </footer>
+  </main>
+
+  <script>
+    const modified = new Date(document.lastModified);
+    const formatted = new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/New_York",
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+      hour: "numeric",
+      minute: "2-digit",
+      timeZoneName: "short"
+    }).format(modified);
+    document.getElementById("last-updated").textContent = `Last updated: ${formatted}`;
+  </script>
+</body>
+</html>
